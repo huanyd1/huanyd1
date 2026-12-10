@@ -69,37 +69,37 @@
 </g>
 
 <g font-family="'Courier New', Courier, monospace" font-size="24" fill="#38bdf8">
-  <text opacity="0" x="120" y="170">P<animate attributeName="opacity" begin="0.8s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="134" y="170">S<animate attributeName="opacity" begin="0.84s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="150" y="170"> <animate attributeName="opacity" begin="0.88s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="160" y="170">C<animate attributeName="opacity" begin="0.92s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="176" y="170">:<animate attributeName="opacity" begin="0.96s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="184" y="170">\<animate attributeName="opacity" begin="1.0s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="198" y="170">g<animate attributeName="opacity" begin="1.04s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="212" y="170">i<animate attributeName="opacity" begin="1.08s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="222" y="170">t<animate attributeName="opacity" begin="1.12s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="235" y="170">h<animate attributeName="opacity" begin="1.16s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="248" y="170">u<animate attributeName="opacity" begin="1.2s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="262" y="170">b<animate attributeName="opacity" begin="1.24s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="277" y="170">\<animate attributeName="opacity" begin="1.28s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="290" y="170">h<animate attributeName="opacity" begin="1.32s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="302" y="170">u<animate attributeName="opacity" begin="1.36s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="315" y="170">a<animate attributeName="opacity" begin="1.4s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="328" y="170">n<animate attributeName="opacity" begin="1.44s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="340" y="170">y<animate attributeName="opacity" begin="1.48s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="355" y="170">d<animate attributeName="opacity" begin="1.52s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="370" y="170">1<animate attributeName="opacity" begin="1.56s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="385" y="170">&gt;<animate attributeName="opacity" begin="1.6s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="120.0" y="170">P<animate attributeName="opacity" begin="0.8s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="134.4" y="170">S<animate attributeName="opacity" begin="0.84s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="148.8" y="170"> <animate attributeName="opacity" begin="0.88s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="163.2" y="170">C<animate attributeName="opacity" begin="0.92s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="177.6" y="170">:<animate attributeName="opacity" begin="0.96s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="192.0" y="170">\<animate attributeName="opacity" begin="1.0s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="206.4" y="170">g<animate attributeName="opacity" begin="1.04s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="220.8" y="170">i<animate attributeName="opacity" begin="1.08s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="235.2" y="170">t<animate attributeName="opacity" begin="1.12s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="249.6" y="170">h<animate attributeName="opacity" begin="1.16s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="264.0" y="170">u<animate attributeName="opacity" begin="1.2s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="278.4" y="170">b<animate attributeName="opacity" begin="1.24s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="292.8" y="170">\<animate attributeName="opacity" begin="1.28s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="307.2" y="170">h<animate attributeName="opacity" begin="1.32s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="321.6" y="170">u<animate attributeName="opacity" begin="1.36s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="336.0" y="170">a<animate attributeName="opacity" begin="1.4s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="350.4" y="170">n<animate attributeName="opacity" begin="1.44s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="364.8" y="170">y<animate attributeName="opacity" begin="1.48s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="379.2" y="170">d<animate attributeName="opacity" begin="1.52s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="393.6" y="170">1<animate attributeName="opacity" begin="1.56s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="408.0" y="170">&gt;<animate attributeName="opacity" begin="1.6s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
 </g>
 
 <g font-family="'Courier New', Courier, monospace" font-size="24" fill="white">
-  <text opacity="0" x="405" y="170">b<animate attributeName="opacity" begin="1.72s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="420" y="170">o<animate attributeName="opacity" begin="1.76s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="435" y="170">o<animate attributeName="opacity" begin="1.8s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
-  <text opacity="0" x="450" y="170">t<animate attributeName="opacity" begin="1.84s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="436.8" y="170">b<animate attributeName="opacity" begin="1.72s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="451.2" y="170">o<animate attributeName="opacity" begin="1.76s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="465.6" y="170">o<animate attributeName="opacity" begin="1.8s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
+  <text opacity="0" x="480.0" y="170">t<animate attributeName="opacity" begin="1.84s" dur="0.04s" from="0" to="1" fill="freeze"/></text>
 </g>
 
-<rect x="482" y="150" width="12" height="24" fill="#38bdf8" opacity="0">
+<rect x="498.4" y="150" width="12" height="24" fill="#38bdf8" opacity="0">
   <animate attributeName="opacity" values="1;0;1" dur="0.4s" begin="1.88s" repeatCount="2"/>
   <set attributeName="opacity" to="0" begin="2.68s" fill="freeze"/>
 </rect>
