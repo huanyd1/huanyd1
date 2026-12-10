@@ -2,9 +2,9 @@
 """
 generate_stats.py
 
-Gọi GitHub GraphQL API để lấy: total stars, total commits, repo count,
-followers, và top languages (tính theo tỉ lệ byte code trong các repo
-không phải fork). Sau đó render ra assets/github-stats.svg.
+Gọi GitHub GraphQL API để lấy: total stars, total contributions, repo
+count, followers, và top languages (tính theo tỉ lệ byte code trong các
+repo public không phải fork và chưa archive). Sau đó render ra assets/github-stats.svg.
 
 Yêu cầu biến môi trường:
   GH_TOKEN   - Personal Access Token (repo + read:user scope) hoặc
@@ -33,7 +33,7 @@ query($login: String!) {
     name
     followers { totalCount }
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false,
-                 privacy: PUBLIC) {
+                 isArchived: false, privacy: PUBLIC) {
       totalCount
       nodes {
         stargazers { totalCount }
@@ -76,10 +76,13 @@ def compute_stats(user):
     repo_count = user["repositories"]["totalCount"]
     followers = user["followers"]["totalCount"]
 
-    # Commits năm nay tính qua contributionCalendar (public + private,
-    # private chỉ tính nếu token có quyền và user cho phép hiển thị)
-    calendar = user["contributionsCollection"]["contributionCalendar"]
-    total_commits = calendar["totalContributions"]
+    # Contributions 12 tháng gần nhất (commit + PR + issue + review).
+    # Cộng thêm restrictedContributionsCount = phần đóng góp ở repo
+    # private mà token không nhìn thấy chi tiết (thường = 0 khi dùng PAT
+    # của chính mình, nhưng cộng vào cho chắc chắn khớp với số trên profile).
+    contrib = user["contributionsCollection"]
+    total_contributions = (contrib["contributionCalendar"]["totalContributions"]
+                           + contrib["restrictedContributionsCount"])
 
     # Top languages: cộng dồn "size" (byte) theo từng ngôn ngữ trên
     # toàn bộ repo, sau đó lấy tỉ lệ phần trăm
@@ -106,7 +109,7 @@ def compute_stats(user):
 
     return {
         "stars": total_stars,
-        "commits": total_commits,
+        "contributions": total_contributions,
         "repos": repo_count,
         "followers": followers,
         "languages": top_languages,
@@ -184,7 +187,7 @@ def render_fragment(stats: dict):
 
     cards = "".join([
         stat_card(CARD_XS[0], "GitHub Stars", stats["stars"], "#eab308", delay=0.6),
-        stat_card(CARD_XS[1], "Commits (năm nay)", stats["commits"], "#4ade80", delay=0.9),
+        stat_card(CARD_XS[1], "Contributions", stats["contributions"], "#4ade80", delay=0.9),
         stat_card(CARD_XS[2], "Repositories", stats["repos"], "#38bdf8", delay=1.2),
         stat_card(CARD_XS[3], "Followers", stats["followers"], "#f472b6", delay=1.5),
     ])
@@ -305,4 +308,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()

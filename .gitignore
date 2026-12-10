@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+
+# Python
+__pycache__/
+*.pyc
+
+# File trung gian do generate_stats.py sinh ra
+assets/github-stats.svg

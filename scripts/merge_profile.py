@@ -30,9 +30,9 @@ ET.register_namespace("", SVG_NS)
 FONT = "'Courier New', Courier, monospace"
 CHAR_W = 24 * 0.6  # 14.4px — advance width Courier New tại font-size 24
 
-T_LINE5_START = 28.0     # mốc bắt đầu gõ "github-stats", cố định theo terminal.svg gốc của user
-SETTLE_BUFFER = 0.8      # thời gian chờ sau khi gõ xong 1 lệnh + cursor nháy, trước khi "gọi" nội dung
-GAP_AFTER_SECTION = 1.5  # thời gian nghỉ sau khi 1 khối chạy xong animate, trước khi gõ lệnh tiếp theo
+T_LINE5_START = 10.0     # mốc bắt đầu gõ "github-stats", ngay sau dòng focus của terminal.svg (đã tăng tốc ~2.5x)
+SETTLE_BUFFER = 0.4      # thời gian chờ sau khi gõ xong 1 lệnh + cursor nháy, trước khi "gọi" nội dung
+GAP_AFTER_SECTION = 0.6  # thời gian nghỉ sau khi 1 khối chạy xong animate, trước khi gõ lệnh tiếp theo
 
 Y_MARGIN_BEFORE_CONTENT = 45   # khoảng cách từ dòng lệnh xuống nội dung bên dưới
 Y_MARGIN_BEFORE_COMMAND = 45   # khoảng cách từ cuối nội dung xuống dòng lệnh tiếp theo
@@ -79,7 +79,7 @@ def max_end_time(xml_str):
     return max(ends) if ends else 0.0
 
 
-def typed_chars(text, x_start, y, begin_start, step=0.1, color="white"):
+def typed_chars(text, x_start, y, begin_start, step=0.05, color="white"):
     """Sinh <text> gõ từng ký tự theo lưới CHAR_W, khớp spacing terminal gốc."""
     out = []
     for i, ch in enumerate(text):
@@ -104,7 +104,7 @@ def command_line(command, y, t_start):
     prompt_svg, t_after_prompt, x_after_prompt = typed_chars(
         "PS>", 120, y, t_start, color="#38bdf8")
     cmd_svg, t_after_cmd, x_after_cmd = typed_chars(
-        command, x_after_prompt + CHAR_W, y, t_after_prompt + 0.3, color="white")
+        command, x_after_prompt + CHAR_W, y, t_after_prompt + 0.15, color="white")
     cursor_x = x_after_cmd + CHAR_W
     cursor_svg = (
         f'<rect x="{cursor_x:.1f}" y="{y-20}" width="12" height="24" '

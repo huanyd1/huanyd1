@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile.svg" width="100%">
-
-<br><br>
-
-<img src="./assets/snake.svg" width="100%" alt="GitHub contribution snake animation">
+<img src="./assets/profile.svg" width="100%" alt="Huân Đỗ — Backend Engineer · Fintech / Payments. Stack: Angular, ASP.NET Core, SQL Server, C#, Docker. GitHub stats và contribution snake, tự cập nhật mỗi 6 tiếng.">
 
 <br><br>
 
