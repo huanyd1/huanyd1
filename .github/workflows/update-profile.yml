@@ -7,9 +7,16 @@ on:
     branches: [main]
   workflow_dispatch: {}      # cho phép bấm chạy tay trong tab Actions
 
+concurrency:
+  # Merge PR trùng lúc với lịch chạy 6 tiếng -> 2 job cùng commit/push sẽ
+  # đè nhau hoặc bị reject. Xếp hàng chạy lần lượt, không huỷ job đang chạy.
+  group: update-profile
+  cancel-in-progress: false
+
 jobs:
   update-profile:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
