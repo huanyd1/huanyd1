@@ -106,10 +106,12 @@ def command_line(command, y, t_start):
     cmd_svg, t_after_cmd, x_after_cmd = typed_chars(
         command, x_after_prompt + CHAR_W, y, t_after_prompt + 0.15, color="white")
     cursor_x = x_after_cmd + CHAR_W
+    # Cursor nháy đúng 2 lần trong SETTLE_BUFFER rồi tắt, để không còn
+    # nháy đè lên nội dung vừa được "in ra" bên dưới.
     cursor_svg = (
         f'<rect x="{cursor_x:.1f}" y="{y-20}" width="12" height="24" '
         f'fill="#38bdf8" opacity="0">'
-        f'<animate attributeName="opacity" values="1;0;1" dur="0.4s" '
+        f'<animate attributeName="opacity" values="1;0;1" dur="{SETTLE_BUFFER / 2:.2f}s" '
         f'begin="{t_after_cmd:.2f}s" repeatCount="2"/></rect>'
     )
     t_trigger = t_after_cmd + SETTLE_BUFFER
